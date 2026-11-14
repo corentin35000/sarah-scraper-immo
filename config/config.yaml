@@ -1,0 +1,62 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  immo-scraper — configuration
+#  Ce fichier est relu automatiquement quand il est modifié : pas besoin de
+#  redémarrer le conteneur pour changer un filtre.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Cadence : chaque site est relu au plus toutes les 60 secondes.
+intervalle: 60s
+# Pause minimale entre deux requêtes vers un même site.
+pause_entre_requetes: 2s
+# Ne pas renvoyer un bien déjà envoyé via un autre site (même type, code postal, prix, surface).
+dedoublonnage_entre_sites: false
+
+# ── FILTRES ──────────────────────────────────────────────────────────────────
+filtres:
+  types: [maison, appartement]
+  prix_min: 0
+  prix_max: 135000        # €
+  surface_min: 50         # m²
+  surface_max: 0          # 0 = pas de maximum
+  pieces_min: 3
+  chambres_min: 2
+  age_max_jours: 7        # annonces publiées depuis moins de 7 jours
+
+
+# ── ZONES ────────────────────────────────────────────────────────────────────
+# Soit un département entier :           - departement: "14"
+# Soit un cercle autour d'une ville :    - {departement: "61", ville: Argentan, rayon_km: 40}
+zones:
+  # Zone 1 — Normandie
+  - departement: "14"                                         # Calvados
+  - departement: "27"                                         # Eure
+  - {departement: "76", ville: Le Havre, rayon_km: 40}        # Seine-Maritime, secteur du Havre
+  - {departement: "61", ville: Argentan, rayon_km: 40}        # Orne, secteur d'Argentan
+  # Zone 2 — Bretagne / Manche
+  - {departement: "35", ville: Fougères, rayon_km: 40}        # Ille-et-Vilaine nord/est
+  - {departement: "35", ville: Vitré, rayon_km: 40}
+  - {departement: "35", ville: Saint-Malo, rayon_km: 40}
+  - {departement: "50", ville: Avranches, rayon_km: 40}       # Manche, secteur d'Avranches
+
+# ── SITES ────────────────────────────────────────────────────────────────────
+# Tous les sites sont relus toutes les 60 s (cadence globale ci-dessus), toutes pages comprises.
+# actif: false pour en désactiver un ; intervalle: 10m pour en ralentir un.
+sites:
+  afedim:         {actif: true}
+  bienici:        {actif: true}
+  bienveo:        {actif: true}
+  caimmobilier:   {actif: true}
+  century21:      {actif: true}
+  fnaim:          {actif: true}
+  foncia:         {actif: true}
+  giboire:        {actif: true}
+  guenno:         {actif: true}
+  kermarrec:      {actif: true}
+  laforet:        {actif: true}
+  lfi:            {actif: true}
+  nestenn:        {actif: true}
+  notaires:       {actif: true}
+  orpi:           {actif: true}
+  ouestfrance:    {actif: true}
+  pigeault:       {actif: true}
+  squarehabitat:  {actif: true}

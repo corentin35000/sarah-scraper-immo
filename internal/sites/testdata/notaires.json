@@ -1,0 +1,35 @@
+{
+ "dateServeur": "2026-11-14T16:14:51Z",
+ "nbPages": 3,
+ "nbTotalAnnonces": 80,
+ "page": 1,
+ "parPage": 30,
+ "annonceResumeDto": [
+  {
+   "annonceId": 2051064,
+   "bienId": 2280306,
+   "ancienNeuf": "ANCIEN",
+   "codePostal": "14700",
+   "communeNom": "Hoguette",
+   "localiteNom": "LA HOGUETTE",
+   "dateCreation": "2026-07-31T15:45:46Z",
+   "dateMaj": "2026-11-14T07:45:25Z",
+   "inseeCommune": "14332",
+   "inseeDepartement": "14",
+   "descriptionFr": "LA HOGUETTE: Maison en pierres d'environ 140 m² sur 510 m² de terrain 3 chambres, garage",
+   "nbChambres": 3,
+   "nbPieces": 6,
+   "prixAffiche": 116750,
+   "prixTotal": 116750,
+   "surface": 140,
+   "surfaceTerrain": 510,
+   "typeBien": "MAI",
+   "typeTransaction": "VENTE",
+   "viager": "NON",
+   "bienVendu": "INCONNU",
+   "urlDetailAnnonceFr": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/maison/la-hoguette-14/2051064",
+   "urlPhotoPrincipale": "https://media.immobilier.notaires.fr/inotr/media/29/61030/2051064/3f4f76d2_VGA.jpg",
+   "reference": "61030-915"
+  }
+ ]
+}

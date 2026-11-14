@@ -1,0 +1,96 @@
+{
+ "total": 242,
+ "perPage": 24,
+ "from": 0,
+ "realEstateAds": [
+  {
+   "id": "iad-france-2159490",
+   "adType": "buy",
+   "title": "Vente Maison/villa 3 pièces",
+   "propertyType": "house",
+   "city": "Port-en-Bessin-Huppain",
+   "postalCode": "14520",
+   "departmentCode": "14",
+   "price": 125000,
+   "surfaceArea": 54,
+   "roomsQuantity": 3,
+   "bedroomsQuantity": 1,
+   "description": "iad France - Ludovic T. vous propose: A Port-en-Bessin, une maison en bois ...",
+   "publicationDate": "2026-11-13T18:56:21.637Z",
+   "modificationDate": "2026-11-13T18:56:21.637Z",
+   "energyClassification": "G",
+   "hasGarden": true,
+   "hasTerrace": false,
+   "newProperty": false,
+   "blurInfo": {
+    "type": "disk",
+    "radius": 500,
+    "position": {
+     "lat": 49.343,
+     "lon": -0.754
+    }
+   },
+   "district": {
+    "insee_code": "14515",
+    "postal_code": "14520"
+   },
+   "photos": [
+    {
+     "url": "https://file.bienici.com/photo/iad-france-2159490_1.jpg",
+     "url_photo": "x"
+    }
+   ],
+   "reference": "2159490"
+  },
+  {
+   "id": "ag140001-398765432",
+   "title": "Appartement 3 pièces",
+   "propertyType": "flat",
+   "city": "Lisieux",
+   "postalCode": "14100",
+   "departmentCode": "14",
+   "price": 83000,
+   "surfaceArea": 62.5,
+   "roomsQuantity": 3,
+   "bedroomsQuantity": 2,
+   "floor": 0,
+   "description": "Appartement en rez-de-jardin.",
+   "publicationDate": "2026-11-12T14:21:34.251Z",
+   "energyClassification": "D",
+   "hasGarden": false,
+   "hasTerrace": true,
+   "blurInfo": {
+    "position": {
+     "lat": 49.146,
+     "lon": 0.229
+    }
+   },
+   "district": {
+    "insee_code": "14366"
+   },
+   "photos": []
+  },
+  {
+   "id": "prog-neuf-1",
+   "title": "Programme neuf",
+   "propertyType": "programme",
+   "city": "Caen",
+   "postalCode": "14000",
+   "departmentCode": "14",
+   "price": [
+    150000,
+    320000
+   ],
+   "surfaceArea": [
+    40,
+    90
+   ],
+   "roomsQuantity": [
+    2,
+    4
+   ],
+   "publicationDate": "2026-11-11T10:00:00.000Z",
+   "photos": []
+  }
+ ]
+}

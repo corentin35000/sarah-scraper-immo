@@ -1,0 +1,35 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: immo
+      POSTGRES_USER: immo
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?définir POSTGRES_PASSWORD dans .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U immo -d immo"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  scraper:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://immo:${POSTGRES_PASSWORD}@postgres:5432/immo?sslmode=disable
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:?définir TELEGRAM_BOT_TOKEN dans .env}
+      TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID:?définir TELEGRAM_CHAT_ID dans .env}
+      TZ: Europe/Paris
+    volumes:
+      # Le dossier est monté (et pas seulement le fichier) pour que les modifications de
+      # config.yaml faites avec n'importe quel éditeur soient vues par le conteneur.
+      - ./config:/app/config:ro
+    command: ["-config", "/app/config/config.yaml"]
+
+volumes:
+  pgdata:
